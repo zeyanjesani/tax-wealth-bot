@@ -1,0 +1,168 @@
+{
+  "results": [
+    {
+      "strategy": "Buy and hold",
+      "total_return": 1.3955420317301424,
+      "yearly_return": 0.13157459152586481,
+      "sharpe": 0.7870076131553712,
+      "max_drawdown": -0.22228095812779258,
+      "time_invested": 1.0,
+      "accuracy": 0.5457608085345311,
+      "trades": 1
+    },
+    {
+      "strategy": "Bot rule (hand weights)",
+      "total_return": -0.19890429726919057,
+      "yearly_return": -0.03089247726983746,
+      "sharpe": -0.4615896791696546,
+      "max_drawdown": -0.20394076681188666,
+      "time_invested": 0.15553060078607525,
+      "accuracy": 0.45592363840539024,
+      "trades": 362
+    },
+    {
+      "strategy": "Momentum only",
+      "total_return": 0.2372607232284727,
+      "yearly_return": 0.030582269708341103,
+      "sharpe": 0.3150354603352222,
+      "max_drawdown": -0.196635304815307,
+      "time_invested": 0.6917462099943852,
+      "accuracy": 0.498034811903425,
+      "trades": 136
+    },
+    {
+      "strategy": "Logistic regression",
+      "total_return": 0.8993162476818459,
+      "yearly_return": 0.09501411327177145,
+      "sharpe": 0.6274493119157736,
+      "max_drawdown": -0.22346702140845998,
+      "time_invested": 0.9573273441886581,
+      "accuracy": 0.5401459854014599,
+      "trades": 89
+    },
+    {
+      "strategy": "XGBoost",
+      "total_return": 0.6682750569244738,
+      "yearly_return": 0.0751014267523229,
+      "sharpe": 0.5447917081550975,
+      "max_drawdown": -0.19796717457973068,
+      "time_invested": 0.7630544637843908,
+      "accuracy": 0.523301516002246,
+      "trades": 489
+    },
+    {
+      "strategy": "Text model (TF-IDF)",
+      "total_return": 1.0969739294088243,
+      "yearly_return": 0.11046106871370065,
+      "sharpe": 0.7077557834943515,
+      "max_drawdown": -0.19388242085950957,
+      "time_invested": 0.9522740033688939,
+      "accuracy": 0.5395845030881528,
+      "trades": 119
+    }
+  ],
+  "learned_weights": {
+    "Bot momentum score": -0.1057,
+    "Average headline sentiment": -0.0936,
+    "Share of negative headlines": -0.0823,
+    "20-day volatility": -0.0738,
+    "5-day return": -0.0504,
+    "Price above 50-day average": 0.0333,
+    "Most negative headline": -0.0267,
+    "20-day return": 0.0002
+  },
+  "single_stocks": [
+    {
+      "ticker": "AAPL",
+      "buy_and_hold": {
+        "strategy": "hold",
+        "total_return": 7.2996262200797695,
+        "yearly_return": 0.34908976711073936,
+        "sharpe": 1.2229371441649426,
+        "max_drawdown": -0.43797165923886494,
+        "time_invested": 1.0,
+        "accuracy": 0.527793374508703,
+        "trades": 1
+      },
+      "momentum_rule": {
+        "strategy": "rule",
+        "total_return": 1.857239391484752,
+        "yearly_return": 0.16014828915972767,
+        "sharpe": 0.8329742618503281,
+        "max_drawdown": -0.2549174950385067,
+        "time_invested": 0.6720943290286356,
+        "accuracy": 0.5053340819764177,
+        "trades": 136
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "buy_and_hold": {
+        "strategy": "hold",
+        "total_return": 2.5598324326818642,
+        "yearly_return": 0.19680589996823405,
+        "sharpe": 0.8416835437652891,
+        "max_drawdown": -0.26365630319368905,
+        "time_invested": 1.0,
+        "accuracy": 0.5058955642897248,
+        "trades": 1
+      },
+      "momentum_rule": {
+        "strategy": "rule",
+        "total_return": 1.1716516102087864,
+        "yearly_return": 0.11597285819103198,
+        "sharpe": 0.6863490374465778,
+        "max_drawdown": -0.23629046692995825,
+        "time_invested": 0.618192026951151,
+        "accuracy": 0.5092644581695677,
+        "trades": 102
+      }
+    },
+    {
+      "ticker": "IBM",
+      "buy_and_hold": {
+        "strategy": "hold",
+        "total_return": 0.7292868019517065,
+        "yearly_return": 0.08057931150270758,
+        "sharpe": 0.4858967214384652,
+        "max_drawdown": -0.4076365357848145,
+        "time_invested": 1.0,
+        "accuracy": 0.5075800112296462,
+        "trades": 1
+      },
+      "momentum_rule": {
+        "strategy": "rule",
+        "total_return": -0.1271850878726214,
+        "yearly_return": -0.019063562963322123,
+        "sharpe": -0.0578574376993259,
+        "max_drawdown": -0.3790625565163508,
+        "time_invested": 0.6002245929253228,
+        "accuracy": 0.48736664795058954,
+        "trades": 139
+      }
+    },
+    {
+      "ticker": "SBUX",
+      "buy_and_hold": {
+        "strategy": "hold",
+        "total_return": 12.875726698636182,
+        "yearly_return": 0.4508476520050777,
+        "sharpe": 1.393009582997827,
+        "max_drawdown": -0.2979979810087042,
+        "time_invested": 1.0,
+        "accuracy": 0.5289163391353172,
+        "trades": 1
+      },
+      "momentum_rule": {
+        "strategy": "rule",
+        "total_return": 3.605064806593334,
+        "yearly_return": 0.24120516908483114,
+        "sharpe": 0.9922506665176718,
+        "max_drawdown": -0.2662613933942306,
+        "time_invested": 0.7405951712521056,
+        "accuracy": 0.49971925884334645,
+        "trades": 104
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Example Single Parent (made-up)",
+  "filing_status": "hoh",
+  "age": 38,
+  "wages": 95000,
+  "business_profit": 0,
+  "state_local_taxes": 4000,
+  "mortgage_interest": 0,
+  "yearly_charity": 0,
+  "children_under_17": 2,
+  "other_dependents": 0,
+  "education_credit": "llc",
+  "tuition_paid": 3000,
+  "foreign_tax_paid": 0,
+  "has_hdhp": true,
+  "hsa_coverage": "family",
+  "requested_contributions": {"401k": 8000, "hsa": 4000}
+}

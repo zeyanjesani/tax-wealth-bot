@@ -1,0 +1,17 @@
+{
+  "name": "Example $2M Client (made-up)",
+  "filing_status": "mfj",
+  "age": 48,
+  "business_expenses": 50000,
+  "estimated_tax_payments": 120000,
+  "state_income_tax_paid": 0,
+  "has_hdhp": true,
+  "hsa_coverage": "family",
+  "wants_cash_balance": false,
+  "nqdc_max": 300000,
+  "harvestable_losses": 60000,
+  "bunch_years": 1,
+  "business_is_service": true,
+  "state_tax_rate": 0.0,
+  "retirement_tax_rate": 0.24
+}

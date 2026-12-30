@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+data/paper_account.json
+data/signal_log.csv
+reports/
+form_ai/generated/

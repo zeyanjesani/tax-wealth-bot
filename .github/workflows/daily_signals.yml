@@ -1,0 +1,44 @@
+# Scores the watchlist with LIVE data when started by hand
+# and commits the signal log, so the bot's accuracy can be measured over time
+# (python main.py --score). No trades are placed.
+#
+# Setup: in the GitHub repo, Settings > Secrets and variables > Actions, add
+#   REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, and optionally NEWSAPI_KEY.
+name: daily-signals
+
+on:
+  workflow_dispatch:            # runs only when started by hand from the Actions tab
+
+permissions:
+  contents: write               # needed to commit the updated log
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Score today's signals with live data
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+        run: |
+          python main.py --signals-only
+          python main.py --score
+
+      - name: Commit the signal log
+        run: |
+          git config user.name "daily-signals bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f data/signal_log.csv
+          git commit -m "Daily signals $(date -u +%Y-%m-%d)" || echo "Nothing new to commit"
+          git push

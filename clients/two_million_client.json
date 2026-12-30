@@ -1,0 +1,18 @@
+{
+  "name": "Example $2M Client (made-up): married tech executive in Texas with a consulting LLC",
+  "filing_status": "mfj",
+  "age": 48,
+  "wages": 1500000,
+  "business_profit": 500000,
+  "long_term_gains": 200000,
+  "harvestable_losses": 60000,
+  "state_local_taxes": 30000,
+  "mortgage_interest": 35000,
+  "yearly_charity": 25000,
+  "bunch_years": 5,
+  "has_hdhp": true,
+  "hsa_coverage": "family",
+  "wants_cash_balance": true,
+  "nqdc_max": 300000,
+  "requested_contributions": null
+}

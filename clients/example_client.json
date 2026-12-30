@@ -1,0 +1,13 @@
+{
+  "name": "Example Client (sample data)",
+  "filing_status": "single",
+  "age": 30,
+  "wages": 180000,
+  "business_profit": 25000,
+  "state_local_taxes": 0,
+  "mortgage_interest": 0,
+  "yearly_charity": 0,
+  "has_hdhp": true,
+  "hsa_coverage": "self",
+  "requested_contributions": null
+}

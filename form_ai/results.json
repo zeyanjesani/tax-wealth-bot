@@ -1,0 +1,96 @@
+{
+  "A. New forms, familiar wording": {
+    "ml": {
+      "form_type_accuracy": 1.0,
+      "field_accuracy": 1.0,
+      "whole_form_accuracy": 1.0,
+      "field_accuracy_by_style": {
+        "grid": 1.0,
+        "inline": 1.0,
+        "stacked": 1.0,
+        "tight": 1.0
+      }
+    },
+    "rules": {
+      "form_type_accuracy": 0.9228571428571428,
+      "field_accuracy": 0.4430769230769231,
+      "whole_form_accuracy": 0.32285714285714284,
+      "field_accuracy_by_style": {
+        "grid": 0.21323529411764705,
+        "inline": 0.5420560747663551,
+        "stacked": 0.5369127516778524,
+        "tight": 0.41721854304635764
+      }
+    },
+    "forms": 350
+  },
+  "B. New forms, never-seen wording": {
+    "ml": {
+      "form_type_accuracy": 1.0,
+      "field_accuracy": 0.8707692307692307,
+      "whole_form_accuracy": 0.78,
+      "field_accuracy_by_style": {
+        "grid": 0.9150326797385621,
+        "inline": 0.9162011173184358,
+        "stacked": 0.9230769230769231,
+        "tight": 0.7114093959731543
+      }
+    },
+    "rules": {
+      "form_type_accuracy": 0.8457142857142858,
+      "field_accuracy": 0.04461538461538461,
+      "whole_form_accuracy": 0.0,
+      "field_accuracy_by_style": {
+        "grid": 0.013071895424836602,
+        "inline": 0.0670391061452514,
+        "stacked": 0.05917159763313609,
+        "tight": 0.03355704697986577
+      }
+    },
+    "forms": 350
+  },
+  "C. Blurry rotated scans (OCR)": {
+    "ml": {
+      "form_type_accuracy": 1.0,
+      "field_accuracy": 0.8782051282051282,
+      "whole_form_accuracy": 0.8214285714285714,
+      "field_accuracy_by_style": {
+        "grid": 0.9772727272727273,
+        "inline": 0.7407407407407407,
+        "stacked": 0.9761904761904762,
+        "tight": 0.7674418604651163
+      }
+    },
+    "rules": {
+      "form_type_accuracy": 0.9404761904761905,
+      "field_accuracy": 0.32051282051282054,
+      "whole_form_accuracy": 0.23809523809523808,
+      "field_accuracy_by_style": {
+        "grid": 0.2727272727272727,
+        "inline": 0.18518518518518517,
+        "stacked": 0.40476190476190477,
+        "tight": 0.37209302325581395
+      }
+    },
+    "forms": 84
+  },
+  "D. Grid layout never seen in training": {
+    "ml": {
+      "form_type_accuracy": 1.0,
+      "field_accuracy": 0.5674740484429066,
+      "whole_form_accuracy": 0.4810126582278481,
+      "field_accuracy_by_style": {
+        "grid": 0.5674740484429066
+      }
+    },
+    "rules": {
+      "form_type_accuracy": 0.9240506329113924,
+      "field_accuracy": 0.10726643598615918,
+      "whole_form_accuracy": 0.08227848101265822,
+      "field_accuracy_by_style": {
+        "grid": 0.10726643598615918
+      }
+    },
+    "forms": 158
+  }
+}

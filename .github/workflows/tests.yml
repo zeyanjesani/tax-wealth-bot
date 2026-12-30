@@ -1,0 +1,40 @@
+# Runs the test suite and a full demo on every push and pull request.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install Tesseract (OCR) and fonts
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr fonts-dejavu-core
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m unittest -v test_bot.py
+
+      - name: End-to-end demo (sample data, rules reader)
+        run: |
+          python make_sample_data.py
+          python make_sample_docs.py
+          python main.py --demo --yes --docs docs/sample_2m
+
+      - name: Retrain the ML form reader, then use it
+        run: |
+          python form_ai/train.py
+          python main.py --demo --yes --ml --docs docs/sample_2m

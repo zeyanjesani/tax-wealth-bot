@@ -1,0 +1,49 @@
+{
+ "AAPL": [
+  "Apple beats revenue estimates as iPhone demand holds",
+  "Apple faces EU fine over App Store rules",
+  "Analysts keep neutral rating on Apple",
+  "Apple announces record buyback"
+ ],
+ "MSFT": [
+  "Microsoft cloud revenue surges 35%",
+  "Microsoft upgraded to outperform by analysts",
+  "Microsoft expands AI data centers",
+  "Microsoft raises guidance for next quarter"
+ ],
+ "NVDA": [
+  "Nvidia posts record data center sales",
+  "Nvidia shares rally on strong AI demand",
+  "Regulators probe chip export rules",
+  "Nvidia upgraded as supply improves",
+  "Nvidia guidance tops estimates"
+ ],
+ "AMZN": [
+  "Amazon announces layoffs in retail division",
+  "AWS revenue grows in line with expectations",
+  "Amazon expands same-day delivery"
+ ],
+ "GOOGL": [
+  "Alphabet search revenue beats estimates",
+  "Google faces new antitrust lawsuit",
+  "Alphabet cloud growth accelerates",
+  "Analysts upgrade Alphabet on AI progress"
+ ],
+ "META": [
+  "Meta shares plunge on higher spending forecast",
+  "Meta downgraded over capex concerns",
+  "Meta ad sales rise 18%",
+  "Meta faces lawsuit over teen safety"
+ ],
+ "TSLA": [
+  "Tesla deliveries miss estimates for second quarter",
+  "Tesla European sales plunge",
+  "Tesla downgraded on margin pressure",
+  "Tesla recall affects 200,000 vehicles",
+  "Tesla robotaxi launch delayed"
+ ],
+ "JPM": [
+  "JPMorgan earnings in line with estimates",
+  "JPMorgan raises dividend"
+ ]
+}
